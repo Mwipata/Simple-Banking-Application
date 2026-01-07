@@ -52,12 +52,12 @@ Persistence: Custom File Handling (Text-based database and audit logging)
 
 ### Steps
 1.  Compile the Code:
-    javac -d . *.java
+    javac -d . .java
 
 2.  Start the Server:
     (This must be running first for clients to connect)
     java bankserver.BankServer
-    *Note: The server will automatically create bank_db.txt and a default Admin account.*
+    *Note: The server will automatically create bank_db.txt and a default Admin account.
 
 3.  Start the Client:
     (Run this in a new terminal window)
@@ -87,7 +87,4 @@ transaction_logs.txt: Stores a permanent audit history of all actions.
 ---
 
 ## Author
-**Joshua**
-Honours Student | Software Engineering
-
-Developed as part of the Computer Science Honours Curriculum.
+**Joshua Mwik-J**
